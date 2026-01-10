@@ -23,7 +23,8 @@ margin: 0 auto;
 display: flex;
 justify-content: space-between;
 align-items: center;
-
+background-color: antiquewhite;
+color: black;
 
 }
 
@@ -37,20 +38,22 @@ img{
     gap: 22px;
     list-style-type: none;
     
+    
 }
 
 .list a{ text-decoration: none;
 
 }
 
-.btn{ color:#FFFFFF;
+.btn{
     border: 1px;
     background-color: #30b868;
     padding: 10px 10px;
     border-radius: 3px;
     margin: 20px 50px 20px;
 }
-.btn a{ text-decoration: none; }
+.btn a{ color:#FFFFFF;
+     text-decoration: none; }
 
 section{width: 100%;
     max-width: 1600px;
@@ -58,18 +61,65 @@ section{width: 100%;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 1400px;
 
 }
 
 .hero-content {
-  max-width: 85%;
+  width: 85%;
+  max-width: 1600px;
   text-align: center;
   color: white;
-  padding:150px 415px 180px 415px;
-  margin: auto;
-  gap: 16px;
-}
-.access{ padding-bottom: 16px;
+  padding: 150px 150px;
+ margin:0 auto;
+  
 }
 
+.access{
+  display: inline-block;
+  background-color: #FFFFFF;
+  
+  padding: 8px 8px;
+  border-radius: 20px;
+  font-size: smaller ;
+  margin-bottom: 16px;
+text-decoration: none;}
+.access a{
+    text-decoration: none;
+    color: #30b868
+}
+
+.str{
+    font-size: 80px;
+    margin: 10px 20px;
+}
+
+.gr{
+    color: #30b868;
+}
+.para{
+    padding-bottom: 20px;
+}
+
+.hero-buttons {
+  
+  gap: 16px;
+justify-content: space-around;
+
+}
+.b2{ background-color: #30b868;
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+.b2 a{color: #FFFFFF;
+    text-decoration: none;
+}
+
+.b3{background-color:transparent;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: #FFFFFF;
+}
+
+.b3  a{color: #FFFFFF;
+    text-decoration: none;}
