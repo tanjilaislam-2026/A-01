@@ -55,7 +55,7 @@ color: black;
 .btn a{ color:#FFFFFF;
      text-decoration: none; }
 
-section{width: 100%;
+.abc{width: 100%;
     max-width: 1600px;
     background-image:url(./assets/hero-bg.png) ; 
     background-position: center;
@@ -123,3 +123,18 @@ justify-content: space-around;
 
 .b3  a{color: #FFFFFF;
     text-decoration: none;}
+footer{
+    width: 100%;
+    max-width: 1600px;
+    background-color: #001931;
+    color: #FFFFFF;
+    padding: 50px 100px 20px 100px;
+    
+}
+
+.footer-con{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+  
