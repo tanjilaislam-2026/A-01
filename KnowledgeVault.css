@@ -37,9 +37,12 @@ img{
 .list{ display: flex;
     gap: 22px;
     list-style-type: none;
-    
-    
 }
+    
+.st a:hover {
+    color: red;
+}    
+
 
 .list a{ text-decoration: none;
 color: black;
@@ -54,6 +57,10 @@ color: black;
 }
 .btn a{ color:#FFFFFF;
      text-decoration: none; }
+
+.btn a:hover{ color: red;
+
+}
 
 .abc{width: 100%;
     max-width: 1600px;
@@ -106,15 +113,20 @@ text-decoration: none;}
 justify-content: space-around;
 
 }
+
 .b2{ background-color: #30b868;
     margin-right: 10px;
     padding: 10px;
     border-radius: 5px;
 }
+
 .b2 a{color: #FFFFFF;
     text-decoration: none;
 }
 
+.b2 a:hover{
+    color:red
+}
 .b3{background-color:transparent;
     padding: 10px;
     border-radius: 5px;
@@ -123,6 +135,10 @@ justify-content: space-around;
 
 .b3  a{color: #FFFFFF;
     text-decoration: none;}
+
+.b3 a:hover{
+    color:red}
+
 footer{
     width: 100%;
     max-width: 1600px;
@@ -136,6 +152,7 @@ footer{
     align-items: center;
     display: flex;
     justify-content: space-between;
+    padding-right: 100px;
 }
   
 .fa-square-x-twitter{
