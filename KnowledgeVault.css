@@ -138,3 +138,22 @@ footer{
     justify-content: space-between;
 }
   
+.fa-square-x-twitter{
+    color:#FFFFFF;
+}
+
+.fa-linkedin{
+    color:#FFFFFF;
+}
+.fa-square-facebook{
+    color:#FFFFFF;
+}
+
+hr{ opacity: 20%;
+    color: #E5E7EB;
+}
+
+footer p{ padding-top: 20px;
+    text-align: center;
+    font-size:small ;
+}
