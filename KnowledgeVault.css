@@ -6,8 +6,7 @@
 }
 
 
-
-*{
+*{ max-width: 1600px;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -17,9 +16,7 @@ header{
      background-color:#FFFFFF;
     padding-top: 0px;
 }
-
-
-   
+  
 nav{ width:100%;
     max-width: 1600px;
 margin: 0 auto;
@@ -27,9 +24,8 @@ display: flex;
 justify-content: space-between;
 align-items: center;
 
+
 }
-
-
 
 img{
     width: 8%;
@@ -37,24 +33,43 @@ img{
     margin: 20px 20px 20px 100px;
 }
 
-
 .list{ display: flex;
     gap: 22px;
     list-style-type: none;
-
-
+    
 }
 
 .list a{ text-decoration: none;
 
 }
 
-.btn{color: white;
-    border: 3px;
+.btn{ color:#FFFFFF;
+    border: 1px;
     background-color: #30b868;
-    padding: 5px 5px;
+    padding: 10px 10px;
     border-radius: 3px;
     margin: 20px 50px 20px;
 }
+.btn a{ text-decoration: none; }
 
+section{width: 100%;
+    max-width: 1600px;
+    background-image:url(./assets/hero-bg.png) ; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1400px;
+
+}
+
+.hero-content {
+  max-width: 85%;
+  text-align: center;
+  color: white;
+  padding:150px 415px 180px 415px;
+  margin: auto;
+  gap: 16px;
+}
+.access{ padding-bottom: 16px;
+}
 
